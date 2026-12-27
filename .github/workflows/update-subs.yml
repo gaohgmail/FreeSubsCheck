@@ -54,10 +54,14 @@ jobs:
           download_and_verify "$URL_XIAOXI" "byxiaoxi.txt" "text" || true
           download_and_verify "$URL_KOOKER" "kooker.jp.txt" "text" || true
 
+      - name: 生成 v2ray 专用订阅
+        run: |
+          python3 scripts/build_v2ray.py
+
       - name: 判断变更状态并生成 README
         run: |
           # 检查是否有任何订阅文件变动
-          if git diff --exit-code all.yaml mihomo.yaml base64.txt byxiaoxi.txt kooker.jp.txt > /dev/null 2>&1; then
+          if git diff --exit-code all.yaml mihomo.yaml base64.txt byxiaoxi.txt kooker.jp.txt v2ray.txt > /dev/null 2>&1; then
             CHANGE_STATUS="⏸️ 节点内容与上次运行一致，未发现更新"
           else
             CHANGE_STATUS="✅ 节点已成功同步并更新"
@@ -93,6 +97,7 @@ jobs:
           | **Base64 (通用)** | \`https://raw.githubusercontent.com/${{ github.repository }}/main/base64.txt\` |
           | **通用TXT (XiaoXi)** | \`https://raw.githubusercontent.com/${{ github.repository }}/main/byxiaoxi.txt\` |
           | **通用TXT (kooker.jp)** | \`https://raw.githubusercontent.com/${{ github.repository }}/main/kooker.jp.txt\` |
+          | **V2ray 专用 (Base64)** | \`https://raw.githubusercontent.com/${{ github.repository }}/main/v2ray.txt\` |
 
           ---
 
@@ -137,7 +142,7 @@ jobs:
           fi
 
           # 3. 尝试提交 SubsCheck 相关的及 README
-          git add all.yaml mihomo.yaml base64.txt README.md
+          git add all.yaml mihomo.yaml base64.txt README.md v2ray.txt
           if ! git diff --cached --quiet; then
             S_VAL=$(yq '.proxies | length' mihomo.yaml 2>/dev/null || echo 0)
             git commit -m "chore: 同步最新节点 (SubsCheck: $S_VAL)"

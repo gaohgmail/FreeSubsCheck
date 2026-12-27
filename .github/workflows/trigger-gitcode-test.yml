@@ -1,6 +1,8 @@
 name: Trigger GitCode Node Test
 
 on:
+  schedule:
+    - cron: '0 22 * * *'  # 每天北京时间 06:00 触发一次 GitCode 节点测试
   workflow_dispatch:
 
 jobs:

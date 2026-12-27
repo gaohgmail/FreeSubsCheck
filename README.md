@@ -16,11 +16,11 @@
 ### 🚀 订阅链接
 | 类型 | 订阅地址 |
 | :--- | :--- |
-| **Mihomo / Clash Meta** | `https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml` |
-| **Clash / Standard** | `https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/all.yaml` |
-| **Base64 (通用)** | `https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/base64.txt` |
-| **通用TXT (XiaoXi)** | `https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/byxiaoxi.txt` |
-| **通用TXT (kooker.jp)** | `https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/kooker.jp.txt` |
+| **Mihomo / Clash Meta** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/mihomo.yaml` |
+| **Clash / Standard** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/all.yaml` |
+| **Base64 (通用)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/base64.txt` |
+| **通用TXT (XiaoXi)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/byxiaoxi.txt` |
+| **通用TXT (kooker.jp)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/kooker.jp.txt` |
 
 ---
 

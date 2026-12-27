@@ -5,7 +5,7 @@
 ![XiaoXi](https://img.shields.io/badge/XiaoXi-2-orange)
 ![kooker.jp](https://img.shields.io/badge/kooker.jp-752-purple)
 
-> **最后同步时间**：`2026-12-27 21:11:47` (北京时间)  
+> **最后同步时间**：`2026-12-27 21:38:19` (北京时间)  
 > **更新状态**：⏸️ 节点内容与上次运行一致，未发现更新
 
 ### 📊 节点统计
@@ -21,6 +21,7 @@
 | **Base64 (通用)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/base64.txt` |
 | **通用TXT (XiaoXi)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/byxiaoxi.txt` |
 | **通用TXT (kooker.jp)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/kooker.jp.txt` |
+| **V2ray 专用 (Base64)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/v2ray.txt` |
 
 ---
 

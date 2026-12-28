@@ -1,33 +1,41 @@
 {
-  "tested_at": "2026-12-28 00:02:59 +08:00",
-  "pending_files": [],
+  "tested_at": "2026-12-28 22:54:59 +08:00",
+  "pending_files": [
+    "gh-run-7.txt",
+    "gh-run-8.txt",
+    "gh-run-9.txt"
+  ],
   "history_files": [
     "2026-12-27.txt",
     "2026-12-28.txt"
   ],
-  "pending_lines": 0,
+  "pending_lines": 2329,
   "history_lines": 147,
-  "total_lines": 147,
-  "unique": 76,
-  "bad": 0,
-  "tcp_open": 73,
-  "working": 71,
-  "time_sec": 12.1,
+  "total_lines": 2476,
+  "unique": 942,
+  "bad": 1,
+  "tcp_open": 267,
+  "working": 15,
+  "time_sec": 72.0,
   "by_proto": {
     "ss": [
-      12,
-      13
+      0,
+      209
     ],
     "vless": [
-      18,
-      21
+      2,
+      416
     ],
     "vmess": [
-      41,
-      42
+      13,
+      302
+    ],
+    "trojan": [
+      0,
+      15
     ]
   },
-  "lifecycle_nodes": 85,
+  "lifecycle_nodes": 98,
   "target": "https://www.gstatic.com/generate_204",
-  "link": "https://raw.gitcode.com/gaoh17/free-nodes/raw/main/v2ray.txt?download=1"
+  "link": "https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/tested/v2ray.txt"
 }

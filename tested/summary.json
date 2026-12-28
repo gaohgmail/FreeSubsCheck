@@ -1,5 +1,5 @@
 {
-  "tested_at": "2026-12-28 23:44:57 +08:00",
+  "tested_at": "2026-12-28 23:46:18 +08:00",
   "run_date": "2026-12-28",
   "runner": {
     "ip": "111.230.93.5",
@@ -22,21 +22,21 @@
   "input_lines": 705,
   "unique": 672,
   "bad": 0,
-  "tcp_open": 208,
-  "tcp_elapsed_sec": 20.9,
+  "tcp_open": 209,
+  "tcp_elapsed_sec": 20.3,
   "tested": 672,
-  "working": 0,
+  "working": 8,
   "by_proto": {
     "shadowsocks": [
       0,
       198
     ],
     "vless": [
-      0,
+      3,
       216
     ],
     "vmess": [
-      0,
+      5,
       245
     ],
     "trojan": [
@@ -45,15 +45,17 @@
     ]
   },
   "failure_reasons": {
-    "tcp-fail": 464,
-    "proxy-fail": 203,
-    "xray-start-fail": 5
+    "tcp-fail": 463,
+    "proxy-fail": 182,
+    "speed-fail": 6,
+    "slow-speed": 9,
+    "xray-start-fail": 4
   },
-  "proxy_elapsed_sec": 21.7,
-  "time_sec": 21.7,
+  "proxy_elapsed_sec": 58.5,
+  "time_sec": 58.5,
   "min_working": 10,
   "result": "abort_min_working",
-  "elapsed_sec": 22.5,
+  "elapsed_sec": 60.3,
   "log_file": "tested/logs/2026-12-28.log",
   "state_file": "tested/state.json"
 }

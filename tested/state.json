@@ -1,18 +1,18 @@
 {
-  "last_run_at": "2026-12-28 23:45:20 +08:00",
+  "last_run_at": "2026-12-28 23:47:18 +08:00",
   "last_result": "abort_min_working",
   "last_input_file": "v2ray.txt",
   "last_input_sha256": "4ff19df50aebea75ee0b52b667dfce43cb475c001f5112ec5fe86107b10b7977",
   "last_input_size": 227085,
   "last_unique": 672,
-  "last_tcp_open": 208,
+  "last_tcp_open": 209,
   "last_tested": 672,
-  "last_working": 0,
+  "last_working": 8,
   "last_history_files": [
     "2026-12-28.txt"
   ],
   "last_log_file": "tested/logs/2026-12-28.log",
   "last_summary_file": "tested/summary.json",
-  "last_input_changed": true,
+  "last_input_changed": false,
   "last_run_date": "2026-12-28"
 }

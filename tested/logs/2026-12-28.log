@@ -1,21 +1,21 @@
-[2026-12-28 23:44:58] pipeline_start at=2026-12-28 23:44:57 +08:00 repo=/tmp/ghrepo
-[2026-12-28 23:44:58] runner {"city": "Guangzhou", "country": "CN", "ip": "111.230.93.5", "org": "AS45090 Shenzhen Tencent Computer Systems Company Limited", "region": "Guangdong"}
-[2026-12-28 23:44:58] input v2ray.txt bytes=227085 lines=705 sha256=4ff19df50aebea75...
-[2026-12-28 23:44:58] history_files=["2026-12-28.txt"]
-[2026-12-28 23:44:58] source v2ray.txt: lines=705
-[2026-12-28 23:44:58] source tested/history/2026-12-28.txt: lines=26
-[2026-12-28 23:44:58] source tested/v2ray.txt: lines=26
-[2026-12-28 23:44:58] unique=672 bad=0 source_lines=757
-[2026-12-28 23:45:19] tcp_open=208/672 time=20.9s
-[2026-12-28 23:45:19] proxy_progress 100/672 ok=0 elapsed=21.0s
-[2026-12-28 23:45:19] proxy_progress 200/672 ok=0 elapsed=21.1s
-[2026-12-28 23:45:20] proxy_progress 300/672 ok=0 elapsed=21.3s
-[2026-12-28 23:45:20] proxy_progress 400/672 ok=0 elapsed=21.3s
-[2026-12-28 23:45:20] proxy_progress 500/672 ok=0 elapsed=21.5s
-[2026-12-28 23:45:20] proxy_progress 600/672 ok=0 elapsed=21.7s
-[2026-12-28 23:45:20] proxy_progress 672/672 ok=0 elapsed=21.7s
-[2026-12-28 23:45:20] proxy_done tested=672 working=0 failed=672 time=21.7s
-[2026-12-28 23:45:20] by_proto {"shadowsocks": [0, 198], "trojan": [0, 13], "vless": [0, 216], "vmess": [0, 245]}
-[2026-12-28 23:45:20] failure_reasons {"proxy-fail": 203, "tcp-fail": 464, "xray-start-fail": 5}
-[2026-12-28 23:45:20] working=0 below MIN_WORKING=10; keep old tested/v2ray.txt and history
-[2026-12-28 23:45:20] SUMMARY {"bad": 0, "by_proto": {"shadowsocks": [0, 198], "trojan": [0, 13], "vless": [0, 216], "vmess": [0, 245]}, "elapsed_sec": 22.5, "failure_reasons": {"proxy-fail": 203, "tcp-fail": 464, "xray-start-fail": 5}, "history_files": ["2026-12-28.txt"], "input_file": "v2ray.txt", "input_lines": 705, "log_file": "tested/logs/2026-12-28.log", "max_latency_sec": 3.5, "min_speed_kbps": 50.0, "min_working": 10, "previous_tested_included": true, "proxy_elapsed_sec": 21.7, "result": "abort_min_working", "run_date": "2026-12-28", "runner": {"city": "Guangzhou", "country": "CN", "ip": "111.230.93.5", "org": "AS45090 Shenzhen Tencent Computer Systems Company Limited", "region": "Guangdong"}, "source_lines": 757, "speed_timeout_sec": "7", "speed_url": "https://cachefly.cachefly.net/1mb.test", "state_file": "tested/state.json", "target": "https://www.gstatic.com/generate_204", "tcp_elapsed_sec": 20.9, "tcp_open": 208, "tested": 672, "tested_at": "2026-12-28 23:44:57 +08:00", "time_sec": 21.7, "unique": 672, "working": 0}
+[2026-12-28 23:46:20] pipeline_start at=2026-12-28 23:46:18 +08:00 repo=/tmp/ghrepo
+[2026-12-28 23:46:20] runner {"city": "Guangzhou", "country": "CN", "ip": "111.230.93.5", "org": "AS45090 Shenzhen Tencent Computer Systems Company Limited", "region": "Guangdong"}
+[2026-12-28 23:46:20] input v2ray.txt bytes=227085 lines=705 sha256=4ff19df50aebea75...
+[2026-12-28 23:46:20] history_files=["2026-12-28.txt"]
+[2026-12-28 23:46:20] source v2ray.txt: lines=705
+[2026-12-28 23:46:20] source tested/history/2026-12-28.txt: lines=26
+[2026-12-28 23:46:20] source tested/v2ray.txt: lines=26
+[2026-12-28 23:46:20] unique=672 bad=0 source_lines=757
+[2026-12-28 23:46:40] tcp_open=209/672 time=20.3s
+[2026-12-28 23:46:44] proxy_progress 100/672 ok=0 elapsed=24.4s
+[2026-12-28 23:46:50] proxy_progress 200/672 ok=0 elapsed=30.7s
+[2026-12-28 23:46:54] proxy_progress 300/672 ok=3 elapsed=34.5s
+[2026-12-28 23:47:03] proxy_progress 400/672 ok=5 elapsed=43.6s
+[2026-12-28 23:47:06] proxy_progress 500/672 ok=7 elapsed=46.5s
+[2026-12-28 23:47:09] proxy_progress 600/672 ok=7 elapsed=49.9s
+[2026-12-28 23:47:18] proxy_progress 672/672 ok=8 elapsed=58.5s
+[2026-12-28 23:47:18] proxy_done tested=672 working=8 failed=664 time=58.5s
+[2026-12-28 23:47:18] by_proto {"shadowsocks": [0, 198], "trojan": [0, 13], "vless": [3, 216], "vmess": [5, 245]}
+[2026-12-28 23:47:18] failure_reasons {"proxy-fail": 182, "slow-speed": 9, "speed-fail": 6, "tcp-fail": 463, "xray-start-fail": 4}
+[2026-12-28 23:47:18] working=8 below MIN_WORKING=10; keep old tested/v2ray.txt and history
+[2026-12-28 23:47:18] SUMMARY {"bad": 0, "by_proto": {"shadowsocks": [0, 198], "trojan": [0, 13], "vless": [3, 216], "vmess": [5, 245]}, "elapsed_sec": 60.3, "failure_reasons": {"proxy-fail": 182, "slow-speed": 9, "speed-fail": 6, "tcp-fail": 463, "xray-start-fail": 4}, "history_files": ["2026-12-28.txt"], "input_file": "v2ray.txt", "input_lines": 705, "log_file": "tested/logs/2026-12-28.log", "max_latency_sec": 3.5, "min_speed_kbps": 50.0, "min_working": 10, "previous_tested_included": true, "proxy_elapsed_sec": 58.5, "result": "abort_min_working", "run_date": "2026-12-28", "runner": {"city": "Guangzhou", "country": "CN", "ip": "111.230.93.5", "org": "AS45090 Shenzhen Tencent Computer Systems Company Limited", "region": "Guangdong"}, "source_lines": 757, "speed_timeout_sec": "7", "speed_url": "https://cachefly.cachefly.net/1mb.test", "state_file": "tested/state.json", "target": "https://www.gstatic.com/generate_204", "tcp_elapsed_sec": 20.3, "tcp_open": 209, "tested": 672, "tested_at": "2026-12-28 23:46:18 +08:00", "time_sec": 58.5, "unique": 672, "working": 8}

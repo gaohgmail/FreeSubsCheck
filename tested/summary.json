@@ -1,5 +1,5 @@
 {
-  "tested_at": "2026-12-28 23:49:20 +08:00",
+  "tested_at": "2026-12-28 23:55:43 +08:00",
   "run_date": "2026-12-28",
   "runner": {
     "ip": "111.230.93.5",
@@ -10,33 +10,29 @@
   },
   "input_file": "v2ray.txt",
   "target": "https://www.gstatic.com/generate_204",
-  "speed_url": "https://cachefly.cachefly.net/1mb.test",
-  "min_speed_kbps": 50.0,
-  "max_latency_sec": 3.5,
-  "speed_timeout_sec": "7",
   "history_files": [
     "2026-12-28.txt"
   ],
   "previous_tested_included": true,
-  "source_lines": 757,
+  "source_lines": 715,
   "input_lines": 705,
-  "unique": 672,
+  "unique": 671,
   "bad": 0,
-  "tcp_open": 201,
-  "tcp_elapsed_sec": 20.5,
-  "tested": 672,
-  "working": 5,
+  "tcp_open": 205,
+  "tcp_elapsed_sec": 20.4,
+  "tested": 671,
+  "working": 25,
   "by_proto": {
     "shadowsocks": [
       0,
       198
     ],
     "vless": [
-      4,
-      216
+      10,
+      215
     ],
     "vmess": [
-      1,
+      15,
       245
     ],
     "trojan": [
@@ -45,45 +41,68 @@
     ]
   },
   "failure_reasons": {
-    "tcp-fail": 471,
-    "proxy-fail": 180,
-    "xray-start-fail": 7,
-    "slow-speed": 6,
-    "speed-fail": 3
+    "tcp-fail": 466,
+    "proxy-fail": 173,
+    "xray-start-fail": 7
   },
-  "proxy_elapsed_sec": 54.6,
-  "time_sec": 54.6,
-  "min_working": 3,
+  "proxy_elapsed_sec": 46.8,
+  "time_sec": 46.8,
+  "min_working": 10,
   "result": "published",
   "history_output": "tested/history/2026-12-28.txt",
   "working_sample": [
     {
-      "remark": "🇬🇧 英国 09",
+      "remark": "🇺🇸 美国 17",
       "proto": "vless",
-      "detail": "ok lat=1.02s speed=339.0KB/s"
+      "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "🇳🇱NL_1|2.2MB/s",
-      "proto": "vless",
-      "detail": "ok lat=1.04s speed=248.9KB/s"
+      "remark": "美国 加州",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "🇧🇾BY_1|2.2MB/s",
-      "proto": "vless",
-      "detail": "ok lat=1.52s speed=243.4KB/s"
-    },
-    {
-      "remark": "🇩🇪 德国 | DEU",
-      "proto": "vless",
-      "detail": "ok lat=0.93s speed=171.2KB/s"
+      "remark": "🇨🇭 瑞士 | CHE",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
     },
     {
       "remark": "🇩🇪 德国 | DEU",
       "proto": "vmess",
-      "detail": "ok lat=2.07s speed=118.6KB/s"
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
     }
   ],
-  "elapsed_sec": 55.4,
+  "elapsed_sec": 47.5,
   "log_file": "tested/logs/2026-12-28.log",
   "state_file": "tested/state.json"
 }

@@ -1,8 +1,8 @@
 {
-  "tested_at": "2026-12-28 23:46:18 +08:00",
+  "tested_at": "2026-12-28 23:47:42 +08:00",
   "run_date": "2026-12-28",
   "runner": {
-    "ip": "111.230.93.5",
+    "ip": "42.193.175.155",
     "city": "Guangzhou",
     "region": "Guangdong",
     "country": "CN",
@@ -22,21 +22,21 @@
   "input_lines": 705,
   "unique": 672,
   "bad": 0,
-  "tcp_open": 209,
-  "tcp_elapsed_sec": 20.3,
+  "tcp_open": 204,
+  "tcp_elapsed_sec": 20.6,
   "tested": 672,
-  "working": 8,
+  "working": 4,
   "by_proto": {
     "shadowsocks": [
       0,
       198
     ],
     "vless": [
-      3,
+      1,
       216
     ],
     "vmess": [
-      5,
+      3,
       245
     ],
     "trojan": [
@@ -45,17 +45,18 @@
     ]
   },
   "failure_reasons": {
-    "tcp-fail": 463,
-    "proxy-fail": 182,
-    "speed-fail": 6,
-    "slow-speed": 9,
+    "tcp-fail": 468,
+    "proxy-fail": 181,
+    "slow-latency": 3,
+    "slow-speed": 5,
+    "speed-fail": 7,
     "xray-start-fail": 4
   },
-  "proxy_elapsed_sec": 58.5,
-  "time_sec": 58.5,
-  "min_working": 10,
+  "proxy_elapsed_sec": 56.4,
+  "time_sec": 56.4,
+  "min_working": 5,
   "result": "abort_min_working",
-  "elapsed_sec": 60.3,
+  "elapsed_sec": 57.8,
   "log_file": "tested/logs/2026-12-28.log",
   "state_file": "tested/state.json"
 }

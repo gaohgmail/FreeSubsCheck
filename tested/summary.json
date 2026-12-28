@@ -1,8 +1,8 @@
 {
-  "tested_at": "2026-12-28 23:47:42 +08:00",
+  "tested_at": "2026-12-28 23:49:20 +08:00",
   "run_date": "2026-12-28",
   "runner": {
-    "ip": "42.193.175.155",
+    "ip": "111.230.93.5",
     "city": "Guangzhou",
     "region": "Guangdong",
     "country": "CN",
@@ -22,21 +22,21 @@
   "input_lines": 705,
   "unique": 672,
   "bad": 0,
-  "tcp_open": 204,
-  "tcp_elapsed_sec": 20.6,
+  "tcp_open": 201,
+  "tcp_elapsed_sec": 20.5,
   "tested": 672,
-  "working": 4,
+  "working": 5,
   "by_proto": {
     "shadowsocks": [
       0,
       198
     ],
     "vless": [
-      1,
+      4,
       216
     ],
     "vmess": [
-      3,
+      1,
       245
     ],
     "trojan": [
@@ -45,18 +45,45 @@
     ]
   },
   "failure_reasons": {
-    "tcp-fail": 468,
-    "proxy-fail": 181,
-    "slow-latency": 3,
-    "slow-speed": 5,
-    "speed-fail": 7,
-    "xray-start-fail": 4
+    "tcp-fail": 471,
+    "proxy-fail": 180,
+    "xray-start-fail": 7,
+    "slow-speed": 6,
+    "speed-fail": 3
   },
-  "proxy_elapsed_sec": 56.4,
-  "time_sec": 56.4,
-  "min_working": 5,
-  "result": "abort_min_working",
-  "elapsed_sec": 57.8,
+  "proxy_elapsed_sec": 54.6,
+  "time_sec": 54.6,
+  "min_working": 3,
+  "result": "published",
+  "history_output": "tested/history/2026-12-28.txt",
+  "working_sample": [
+    {
+      "remark": "🇬🇧 英国 09",
+      "proto": "vless",
+      "detail": "ok lat=1.02s speed=339.0KB/s"
+    },
+    {
+      "remark": "🇳🇱NL_1|2.2MB/s",
+      "proto": "vless",
+      "detail": "ok lat=1.04s speed=248.9KB/s"
+    },
+    {
+      "remark": "🇧🇾BY_1|2.2MB/s",
+      "proto": "vless",
+      "detail": "ok lat=1.52s speed=243.4KB/s"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vless",
+      "detail": "ok lat=0.93s speed=171.2KB/s"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok lat=2.07s speed=118.6KB/s"
+    }
+  ],
+  "elapsed_sec": 55.4,
   "log_file": "tested/logs/2026-12-28.log",
   "state_file": "tested/state.json"
 }

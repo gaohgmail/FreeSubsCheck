@@ -1,39 +1,106 @@
 {
-  "tested_at": "2026-12-28 23:17:18 +08:00",
-  "pending_files": [
-    "gh-run-10.txt"
-  ],
-  "history_files": [
-    "2026-12-27.txt",
-    "2026-12-28.txt"
-  ],
-  "pending_lines": 655,
-  "history_lines": 91,
-  "total_lines": 746,
-  "unique": 686,
+  "tested_at": "2026-12-28 23:27:14 +08:00",
+  "run_date": "2026-12-28",
+  "runner": {
+    "ip": "111.230.93.5",
+    "city": "Guangzhou",
+    "region": "Guangdong",
+    "country": "CN",
+    "org": "AS45090 Shenzhen Tencent Computer Systems Company Limited"
+  },
+  "input_file": "v2ray.txt",
+  "target": "https://www.gstatic.com/generate_204",
+  "history_files": [],
+  "previous_tested_included": true,
+  "source_lines": 730,
+  "input_lines": 708,
+  "unique": 674,
   "bad": 0,
-  "tcp_open": 193,
-  "working": 22,
-  "time_sec": 52.2,
+  "tcp_open": 210,
+  "tcp_elapsed_sec": 20.7,
+  "tested": 674,
+  "working": 26,
   "by_proto": {
-    "ss": [
+    "shadowsocks": [
       0,
       198
     ],
     "vless": [
-      7,
-      209
+      10,
+      218
     ],
     "vmess": [
-      15,
-      267
+      16,
+      245
     ],
     "trojan": [
       0,
-      12
+      13
     ]
   },
-  "lifecycle_nodes": 106,
-  "target": "https://www.gstatic.com/generate_204",
-  "link": "https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/tested/v2ray.txt"
+  "failure_reasons": {
+    "tcp-fail": 464,
+    "proxy-fail": 180,
+    "xray-start-fail": 4
+  },
+  "proxy_elapsed_sec": 47.9,
+  "time_sec": 47.9,
+  "min_working": 10,
+  "result": "published",
+  "history_output": "tested/history/2026-12-28.txt",
+  "working_sample": [
+    {
+      "remark": "🇺🇸 美国 16",
+      "proto": "vless",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇺🇸 美国 17",
+      "proto": "vless",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "美国 加州",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇨🇭 瑞士 | CHE",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vless",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇩🇪 德国 | DEU",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    }
+  ],
+  "elapsed_sec": 48.5,
+  "log_file": "tested/logs/2026-12-28.log",
+  "state_file": "tested/state.json"
 }

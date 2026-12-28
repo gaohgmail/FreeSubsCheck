@@ -1,0 +1,20 @@
+[2026-12-28 23:27:15] pipeline_start at=2026-12-28 23:27:14 +08:00 repo=/tmp/ghrepo
+[2026-12-28 23:27:15] runner {"city": "Guangzhou", "country": "CN", "ip": "111.230.93.5", "org": "AS45090 Shenzhen Tencent Computer Systems Company Limited", "region": "Guangdong"}
+[2026-12-28 23:27:15] input v2ray.txt bytes=228233 lines=708 sha256=03901e0f2d52b97b...
+[2026-12-28 23:27:15] history_files=[]
+[2026-12-28 23:27:15] source v2ray.txt: lines=708
+[2026-12-28 23:27:15] source tested/v2ray.txt: lines=22
+[2026-12-28 23:27:15] unique=674 bad=0 source_lines=730
+[2026-12-28 23:27:35] tcp_open=210/674 time=20.7s
+[2026-12-28 23:27:40] proxy_progress 100/674 ok=0 elapsed=24.8s
+[2026-12-28 23:27:40] proxy_progress 200/674 ok=3 elapsed=25.2s
+[2026-12-28 23:27:44] proxy_progress 300/674 ok=13 elapsed=29.4s
+[2026-12-28 23:27:49] proxy_progress 400/674 ok=20 elapsed=34.7s
+[2026-12-28 23:27:54] proxy_progress 500/674 ok=23 elapsed=38.8s
+[2026-12-28 23:27:59] proxy_progress 600/674 ok=24 elapsed=44.2s
+[2026-12-28 23:28:03] proxy_progress 674/674 ok=26 elapsed=47.9s
+[2026-12-28 23:28:03] proxy_done tested=674 working=26 failed=648 time=47.9s
+[2026-12-28 23:28:03] by_proto {"shadowsocks": [0, 198], "trojan": [0, 13], "vless": [10, 218], "vmess": [16, 245]}
+[2026-12-28 23:28:03] failure_reasons {"proxy-fail": 180, "tcp-fail": 464, "xray-start-fail": 4}
+[2026-12-28 23:28:03] published working=26 tested/v2ray.txt bytes=10313
+[2026-12-28 23:28:03] SUMMARY {"bad": 0, "by_proto": {"shadowsocks": [0, 198], "trojan": [0, 13], "vless": [10, 218], "vmess": [16, 245]}, "elapsed_sec": 48.5, "failure_reasons": {"proxy-fail": 180, "tcp-fail": 464, "xray-start-fail": 4}, "history_files": [], "history_output": "tested/history/2026-12-28.txt", "input_file": "v2ray.txt", "input_lines": 708, "log_file": "tested/logs/2026-12-28.log", "min_working": 10, "previous_tested_included": true, "proxy_elapsed_sec": 47.9, "result": "published", "run_date": "2026-12-28", "runner": {"city": "Guangzhou", "country": "CN", "ip": "111.230.93.5", "org": "AS45090 Shenzhen Tencent Computer Systems Company Limited", "region": "Guangdong"}, "source_lines": 730, "state_file": "tested/state.json", "target": "https://www.gstatic.com/generate_204", "tcp_elapsed_sec": 20.7, "tcp_open": 210, "tested": 674, "tested_at": "2026-12-28 23:27:14 +08:00", "time_sec": 47.9, "unique": 674, "working": 26, "working_sample": [{"detail": "ok:www.gstatic.com:204", "proto": "vless", "remark": "🇺🇸 美国 16"}, {"detail": "ok:www.gstatic.com:204", "proto": "vless", "remark": "🇺🇸 美国 17"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "美国 加州"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "🇨🇭 瑞士 | CHE"}, {"detail": "ok:www.gstatic.com:204", "proto": "vless", "remark": "🇩🇪 德国 | DEU"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "🇩🇪 德国 | DEU"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "🇩🇪 德国 | DEU"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "🇩🇪 德国 | DEU"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "🇩🇪 德国 | DEU"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "🇩🇪 德国 | DEU"}]}

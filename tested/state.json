@@ -1,0 +1,16 @@
+{
+  "last_run_at": "2026-12-28 23:28:03 +08:00",
+  "last_result": "published",
+  "last_input_file": "v2ray.txt",
+  "last_input_sha256": "03901e0f2d52b97b026fe04ef4196415d2fb52cd1b8bb107982c95602b77a703",
+  "last_input_size": 228233,
+  "last_unique": 674,
+  "last_tcp_open": 210,
+  "last_tested": 674,
+  "last_working": 26,
+  "last_history_files": [],
+  "last_log_file": "tested/logs/2026-12-28.log",
+  "last_summary_file": "tested/summary.json",
+  "last_input_changed": true,
+  "last_run_date": "2026-12-28"
+}

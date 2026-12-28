@@ -1,0 +1,33 @@
+{
+  "tested_at": "2026-12-28 00:02:59 +08:00",
+  "pending_files": [],
+  "history_files": [
+    "2026-12-27.txt",
+    "2026-12-28.txt"
+  ],
+  "pending_lines": 0,
+  "history_lines": 147,
+  "total_lines": 147,
+  "unique": 76,
+  "bad": 0,
+  "tcp_open": 73,
+  "working": 71,
+  "time_sec": 12.1,
+  "by_proto": {
+    "ss": [
+      12,
+      13
+    ],
+    "vless": [
+      18,
+      21
+    ],
+    "vmess": [
+      41,
+      42
+    ]
+  },
+  "lifecycle_nodes": 85,
+  "target": "https://www.gstatic.com/generate_204",
+  "link": "https://raw.gitcode.com/gaoh17/free-nodes/raw/main/v2ray.txt?download=1"
+}

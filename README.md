@@ -14,6 +14,7 @@
 - **SubsCheck（mihomo.yaml / all.yaml 代理总数）**：`3`
 - **Base64 通用订阅（base64.txt）**：`3`
 - **V2ray 专用订阅（v2ray.txt）**：`786`
+- **已测速可用订阅（tested/v2ray.txt）**：`71`
 - **XiaoXi（byxiaoxi.txt）**：`2`
 - **kooker.jp 原始条目数（含非 v2ray 协议）**：`750`
 
@@ -28,6 +29,8 @@
 | **通用TXT (XiaoXi)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/byxiaoxi.txt` |
 | **通用TXT (kooker.jp)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/kooker.jp.txt` |
 | **V2ray 专用 (Base64)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/v2ray.txt` |
+| **已测速可用订阅 (GitHub Raw)** | `https://raw.githubusercontent.com/gaohgmail/FreeSubsCheck/main/tested/v2ray.txt` |
+| **已测速可用订阅 (jsDelivr 备用)** | `https://cdn.jsdelivr.net/gh/gaohgmail/FreeSubsCheck@main/tested/v2ray.txt` |
 
 ---
 

@@ -1,22 +1,22 @@
 # 🌐 订阅自动更新
 
 ![Update](https://img.shields.io/badge/更新频率-每2小时-blue)
-![SubsCheck](https://img.shields.io/badge/SubsCheck-22-green)
-![Base64](https://img.shields.io/badge/Base64-8-blue)
-![V2ray](https://img.shields.io/badge/V2ray-695-8b5cf6)
+![SubsCheck](https://img.shields.io/badge/SubsCheck-65-green)
+![Base64](https://img.shields.io/badge/Base64-16-blue)
+![V2ray](https://img.shields.io/badge/V2ray-745-8b5cf6)
 ![XiaoXi](https://img.shields.io/badge/XiaoXi-2-orange)
-![kooker.jp](https://img.shields.io/badge/kooker.jp-702-purple)
+![kooker.jp](https://img.shields.io/badge/kooker.jp-692-purple)
 
-> **最后同步时间**：`2026-12-29 22:15:31` (北京时间)  
+> **最后同步时间**：`2026-12-30 05:58:17` (北京时间)  
 > **更新状态**：✅ 已更新：all.yaml base64.txt kooker.jp.txt mihomo.yaml v2ray.txt
 
 ### 📊 节点统计
-- **SubsCheck（mihomo.yaml / all.yaml 代理总数）**：`22`
-- **Base64 通用订阅（base64.txt）**：`8`
-- **V2ray 专用订阅（v2ray.txt）**：`695`
+- **SubsCheck（mihomo.yaml / all.yaml 代理总数）**：`65`
+- **Base64 通用订阅（base64.txt）**：`16`
+- **V2ray 专用订阅（v2ray.txt）**：`745`
 - **已测速可用订阅（tested/v2ray.txt）**：`33`
 - **XiaoXi（byxiaoxi.txt）**：`2`
-- **kooker.jp 原始条目数（含非 v2ray 协议）**：`702`
+- **kooker.jp 原始条目数（含非 v2ray 协议）**：`692`
 
 > 注：SubsCheck 是 Clash YAML 的代理总数（含 http 类型）；Base64 / V2ray 是可直接导入的节点链接数，统计口径不同所以数量不一样。
 

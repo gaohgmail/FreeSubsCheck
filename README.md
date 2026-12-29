@@ -7,8 +7,8 @@
 ![XiaoXi](https://img.shields.io/badge/XiaoXi-2-orange)
 ![kooker.jp](https://img.shields.io/badge/kooker.jp-692-purple)
 
-> **最后同步时间**：`2026-12-30 05:58:17` (北京时间)  
-> **更新状态**：✅ 已更新：all.yaml base64.txt kooker.jp.txt mihomo.yaml v2ray.txt
+> **最后同步时间**：`2026-12-30 06:10:46` (北京时间)  
+> **更新状态**：✅ 已更新：v2ray.txt
 
 ### 📊 节点统计
 - **SubsCheck（mihomo.yaml / all.yaml 代理总数）**：`65`

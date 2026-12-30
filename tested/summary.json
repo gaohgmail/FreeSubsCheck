@@ -1,8 +1,8 @@
 {
-  "tested_at": "2026-12-30 06:30:20 +08:00",
-  "run_date": "2026-12-30",
+  "tested_at": "2026-12-31 06:30:59 +08:00",
+  "run_date": "2026-12-31",
   "runner": {
-    "ip": "111.230.93.5",
+    "ip": "42.193.175.155",
     "city": "Guangzhou",
     "region": "Guangdong",
     "country": "CN",
@@ -12,74 +12,74 @@
   "target": "https://www.gstatic.com/generate_204",
   "history_files": [
     "2026-12-28.txt",
-    "2026-12-29.txt"
+    "2026-12-29.txt",
+    "2026-12-30.txt"
   ],
   "previous_tested_included": true,
-  "source_lines": 836,
-  "input_lines": 745,
-  "unique": 726,
-  "bad": 2,
-  "tcp_open": 260,
-  "tcp_elapsed_sec": 20.0,
-  "tested": 726,
-  "working": 29,
+  "source_lines": 822,
+  "input_lines": 706,
+  "unique": 720,
+  "bad": 1,
+  "tcp_open": 247,
+  "tcp_elapsed_sec": 20.4,
+  "tested": 720,
+  "working": 21,
   "by_proto": {
     "shadowsocks": [
-      5,
-      200
+      3,
+      195
     ],
     "vless": [
-      11,
-      276
+      10,
+      282
     ],
     "vmess": [
-      13,
-      238
+      8,
+      237
     ],
     "trojan": [
       0,
-      12
+      6
     ]
   },
   "failure_reasons": {
-    "tcp-fail": 466,
-    "proxy-fail": 230,
-    "xray-start-fail": 1
+    "tcp-fail": 473,
+    "proxy-fail": 226
   },
-  "proxy_elapsed_sec": 46.6,
-  "time_sec": 46.6,
+  "proxy_elapsed_sec": 46.8,
+  "time_sec": 46.8,
   "min_working": 10,
   "result": "published",
-  "history_output": "tested/history/2026-12-30.txt",
+  "history_output": "tested/history/2026-12-31.txt",
   "working_sample": [
     {
-      "remark": "🇮🇹 意大利 05",
+      "remark": "🇩🇪 德国 04",
       "proto": "ss",
       "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "🇩🇪 德国 | DEU 2",
-      "proto": "vmess",
-      "detail": "ok:www.gstatic.com:204"
-    },
-    {
-      "remark": "🇧🇷 巴西 04",
+      "remark": "🇸🇪 瑞典 06",
       "proto": "vless",
       "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "🇮🇹 意大利 10",
+      "remark": "🇩🇪 德国 09",
+      "proto": "ss",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇮🇹IT_6|3.2MB/s",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "美国+Xerox",
       "proto": "vless",
       "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "🇮🇹 意大利 11",
-      "proto": "ss",
-      "detail": "ok:www.gstatic.com:204"
-    },
-    {
-      "remark": "🇮🇹 意大利 12",
-      "proto": "ss",
+      "remark": "🇨🇭 瑞士 | CHE",
+      "proto": "vless",
       "detail": "ok:www.gstatic.com:204"
     },
     {
@@ -88,22 +88,22 @@
       "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "🇩🇪 德国 | DEU",
+      "remark": "🇮🇹 意大利 | ITA",
       "proto": "vmess",
       "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "🇩🇪 德国 | DEU",
+      "remark": "🇮🇹 意大利 | ITA",
       "proto": "vmess",
       "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "🇩🇪 德国 | DEU",
-      "proto": "ss",
+      "remark": "🇳🇱 荷兰 | NLD",
+      "proto": "vless",
       "detail": "ok:www.gstatic.com:204"
     }
   ],
-  "elapsed_sec": 47.2,
-  "log_file": "tested/logs/2026-12-30.log",
+  "elapsed_sec": 47.4,
+  "log_file": "tested/logs/2026-12-31.log",
   "state_file": "tested/state.json"
 }

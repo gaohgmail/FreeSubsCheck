@@ -7,14 +7,14 @@
 ![XiaoXi](https://img.shields.io/badge/XiaoXi-2-orange)
 ![kooker.jp](https://img.shields.io/badge/kooker.jp-668-purple)
 
-> **最后同步时间**：`2027-01-01 06:10:30` (北京时间)  
-> **更新状态**：✅ 已更新：all.yaml base64.txt kooker.jp.txt mihomo.yaml v2ray.txt
+> **最后同步时间**：`2027-01-01 06:58:15` (北京时间)  
+> **更新状态**：⏸️ 订阅内容与上次提交一致（仅刷新同步时间）
 
 ### 📊 节点统计
 - **SubsCheck（mihomo.yaml / all.yaml 代理总数）**：`95`
 - **Base64 通用订阅（base64.txt）**：`16`
 - **V2ray 专用订阅（v2ray.txt）**：`573`
-- **已测速可用订阅（tested/v2ray.txt）**：`21`
+- **已测速可用订阅（tested/v2ray.txt）**：`10`
 - **XiaoXi（byxiaoxi.txt）**：`2`
 - **kooker.jp 原始条目数（含非 v2ray 协议）**：`668`
 

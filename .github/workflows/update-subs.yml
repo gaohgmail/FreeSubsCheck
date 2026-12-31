@@ -120,6 +120,12 @@ jobs:
           | **已测速可用订阅 (GitHub Raw)** | \`https://raw.githubusercontent.com/${{ github.repository }}/main/tested/v2ray.txt\` |
           | **已测速可用订阅 (jsDelivr 备用)** | \`https://cdn.jsdelivr.net/gh/${{ github.repository }}@main/tested/v2ray.txt\` |
 
+          ### 🧰 备用客户端线索
+          - **Throne 桌面端（Windows / Linux / macOS）**：https://github.com/throneproj/Throne
+          - **Throne for Android（安卓端）**：https://github.com/throneproj/ThroneForAndroid
+
+          > 以上为官方客户端仓库，仅作为备用客户端线索；客户端可导入上方的已测速订阅。
+
           ---
 
           ## ⚖️ 免责声明 (Disclaimer)

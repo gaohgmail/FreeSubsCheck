@@ -1,0 +1,25 @@
+[2027-01-02 06:31:44] pipeline_start at=2027-01-02 06:31:38 +08:00 repo=/tmp/ghrepo
+[2027-01-02 06:31:44] runner {"error": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"}
+[2027-01-02 06:31:44] input v2ray.txt bytes=203901 lines=628 sha256=11d46d386344f7ce...
+[2027-01-02 06:31:44] history_files=["2026-12-28.txt", "2026-12-29.txt", "2026-12-30.txt", "2026-12-31.txt", "2027-01-01.txt"]
+[2027-01-02 06:31:44] source v2ray.txt: lines=628
+[2027-01-02 06:31:44] source tested/history/2026-12-28.txt: lines=25
+[2027-01-02 06:31:44] source tested/history/2026-12-29.txt: lines=33
+[2027-01-02 06:31:44] source tested/history/2026-12-30.txt: lines=29
+[2027-01-02 06:31:44] source tested/history/2026-12-31.txt: lines=21
+[2027-01-02 06:31:44] source tested/history/2027-01-01.txt: lines=10
+[2027-01-02 06:31:44] source tested/v2ray.txt: lines=10
+[2027-01-02 06:31:44] unique=674 bad=0 source_lines=756
+[2027-01-02 06:32:10] tcp_open=235/674 time=25.9s
+[2027-01-02 06:32:10] proxy_progress 100/674 ok=0 elapsed=25.9s
+[2027-01-02 06:32:15] proxy_progress 200/674 ok=7 elapsed=31.5s
+[2027-01-02 06:32:21] proxy_progress 300/674 ok=9 elapsed=36.9s
+[2027-01-02 06:32:28] proxy_progress 400/674 ok=15 elapsed=44.0s
+[2027-01-02 06:32:33] proxy_progress 500/674 ok=17 elapsed=48.8s
+[2027-01-02 06:32:37] proxy_progress 600/674 ok=24 elapsed=53.0s
+[2027-01-02 06:32:39] proxy_progress 674/674 ok=31 elapsed=54.9s
+[2027-01-02 06:32:39] proxy_done tested=674 working=31 failed=643 time=54.9s
+[2027-01-02 06:32:39] by_proto {"shadowsocks": [3, 168], "trojan": [0, 12], "vless": [14, 243], "vmess": [14, 251]}
+[2027-01-02 06:32:39] failure_reasons {"proxy-fail": 203, "tcp-fail": 439, "xray-start-fail": 1}
+[2027-01-02 06:32:39] published working=31 tested/v2ray.txt bytes=11933
+[2027-01-02 06:32:39] SUMMARY {"bad": 0, "by_proto": {"shadowsocks": [3, 168], "trojan": [0, 12], "vless": [14, 243], "vmess": [14, 251]}, "elapsed_sec": 61.1, "failure_reasons": {"proxy-fail": 203, "tcp-fail": 439, "xray-start-fail": 1}, "history_files": ["2026-12-28.txt", "2026-12-29.txt", "2026-12-30.txt", "2026-12-31.txt", "2027-01-01.txt"], "history_output": "tested/history/2027-01-02.txt", "input_file": "v2ray.txt", "input_lines": 628, "log_file": "tested/logs/2027-01-02.log", "min_working": 10, "previous_tested_included": true, "proxy_elapsed_sec": 54.9, "result": "published", "run_date": "2027-01-02", "runner": {"error": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"}, "source_lines": 756, "state_file": "tested/state.json", "target": "https://www.gstatic.com/generate_204", "tcp_elapsed_sec": 25.9, "tcp_open": 235, "tested": 674, "tested_at": "2027-01-02 06:31:38 +08:00", "time_sec": 54.9, "unique": 674, "working": 31, "working_sample": [{"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "伊朗 V2CROSS.COM"}, {"detail": "ok:www.gstatic.com:204", "proto": "vless", "remark": "美国+V2CROSS.COM"}, {"detail": "ok:www.gstatic.com:204", "proto": "ss", "remark": "美国+V2CROSS.COM"}, {"detail": "ok:www.gstatic.com:204", "proto": "vless", "remark": "荷兰+V2CROSS.COM"}, {"detail": "ok:www.gstatic.com:204", "proto": "vless", "remark": "US VLESS-02 | free-nodes"}, {"detail": "ok:www.gstatic.com:204", "proto": "vless", "remark": "GB VLESS-03 | free-nodes"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "🇺🇸 美国 | USA"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "美国4|@ripaojiedian"}, {"detail": "ok:www.gstatic.com:204", "proto": "vmess", "remark": "美国5|@ripaojiedian"}, {"detail": "ok:www.gstatic.com:204", "proto": "vless", "remark": "🇩🇪DE_5|1.2MB/s"}]}

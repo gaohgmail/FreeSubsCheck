@@ -1,21 +1,22 @@
 {
-  "last_run_at": "2027-01-01 06:31:29 +08:00",
+  "last_run_at": "2027-01-02 06:32:39 +08:00",
   "last_result": "published",
   "last_input_file": "v2ray.txt",
-  "last_input_sha256": "638e8d31fdb3ab391f6bb356a4bfbf61b03961f2b85b22eba82a692795ceb1ab",
-  "last_input_size": 184545,
-  "last_unique": 609,
-  "last_tcp_open": 164,
-  "last_tested": 609,
-  "last_working": 10,
+  "last_input_sha256": "11d46d386344f7cee2d11c45124f3a2be1023b0f3dedcdee716e6b12f955b423",
+  "last_input_size": 203901,
+  "last_unique": 674,
+  "last_tcp_open": 235,
+  "last_tested": 674,
+  "last_working": 31,
   "last_history_files": [
     "2026-12-28.txt",
     "2026-12-29.txt",
     "2026-12-30.txt",
-    "2026-12-31.txt"
+    "2026-12-31.txt",
+    "2027-01-01.txt"
   ],
-  "last_log_file": "tested/logs/2027-01-01.log",
+  "last_log_file": "tested/logs/2027-01-02.log",
   "last_summary_file": "tested/summary.json",
   "last_input_changed": true,
-  "last_run_date": "2027-01-01"
+  "last_run_date": "2027-01-02"
 }

@@ -1,12 +1,8 @@
 {
-  "tested_at": "2027-01-01 06:30:42 +08:00",
-  "run_date": "2027-01-01",
+  "tested_at": "2027-01-02 06:31:38 +08:00",
+  "run_date": "2027-01-02",
   "runner": {
-    "ip": "111.230.93.5",
-    "city": "Guangzhou",
-    "region": "Guangdong",
-    "country": "CN",
-    "org": "AS45090 Shenzhen Tencent Computer Systems Company Limited"
+    "error": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   },
   "input_file": "v2ray.txt",
   "target": "https://www.gstatic.com/generate_204",
@@ -14,97 +10,99 @@
     "2026-12-28.txt",
     "2026-12-29.txt",
     "2026-12-30.txt",
-    "2026-12-31.txt"
+    "2026-12-31.txt",
+    "2027-01-01.txt"
   ],
   "previous_tested_included": true,
-  "source_lines": 702,
-  "input_lines": 573,
-  "unique": 609,
+  "source_lines": 756,
+  "input_lines": 628,
+  "unique": 674,
   "bad": 0,
-  "tcp_open": 164,
-  "tcp_elapsed_sec": 25.6,
-  "tested": 609,
-  "working": 10,
+  "tcp_open": 235,
+  "tcp_elapsed_sec": 25.9,
+  "tested": 674,
+  "working": 31,
   "by_proto": {
     "shadowsocks": [
-      2,
+      3,
       168
     ],
     "vless": [
-      4,
-      204
+      14,
+      243
     ],
     "vmess": [
-      3,
-      229
+      14,
+      251
     ],
     "trojan": [
-      1,
-      8
+      0,
+      12
     ]
   },
   "failure_reasons": {
-    "tcp-fail": 445,
-    "proxy-fail": 154
+    "tcp-fail": 439,
+    "proxy-fail": 203,
+    "xray-start-fail": 1
   },
-  "proxy_elapsed_sec": 46.5,
-  "time_sec": 46.5,
+  "proxy_elapsed_sec": 54.9,
+  "time_sec": 54.9,
   "min_working": 10,
   "result": "published",
-  "history_output": "tested/history/2027-01-01.txt",
+  "history_output": "tested/history/2027-01-02.txt",
   "working_sample": [
+    {
+      "remark": "伊朗 V2CROSS.COM",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "美国+V2CROSS.COM",
+      "proto": "vless",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "美国+V2CROSS.COM",
+      "proto": "ss",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "荷兰+V2CROSS.COM",
+      "proto": "vless",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "US VLESS-02 | free-nodes",
+      "proto": "vless",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "GB VLESS-03 | free-nodes",
+      "proto": "vless",
+      "detail": "ok:www.gstatic.com:204"
+    },
+    {
+      "remark": "🇺🇸 美国 | USA",
+      "proto": "vmess",
+      "detail": "ok:www.gstatic.com:204"
+    },
     {
       "remark": "美国4|@ripaojiedian",
       "proto": "vmess",
       "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "美国+CloudFlare节点",
-      "proto": "vless",
-      "detail": "ok:www.gstatic.com:204"
-    },
-    {
-      "remark": "英国+V2CROSS.COM",
-      "proto": "vless",
-      "detail": "ok:www.gstatic.com:204"
-    },
-    {
-      "remark": "GB SS-01 | free-nodes",
-      "proto": "ss",
-      "detail": "ok:www.gstatic.com:204"
-    },
-    {
-      "remark": "GB VMESS-02 | free-nodes",
+      "remark": "美国5|@ripaojiedian",
       "proto": "vmess",
       "detail": "ok:www.gstatic.com:204"
     },
     {
-      "remark": "🇨🇳 中国 未知19",
-      "proto": "vmess",
-      "detail": "ok:www.gstatic.com:204"
-    },
-    {
-      "remark": "🇭🇰 香港 www.v2s.com] NO",
-      "proto": "trojan",
-      "detail": "ok:www.gstatic.com:204"
-    },
-    {
-      "remark": "🇳🇱 荷兰 11.1MB/s",
-      "proto": "ss",
-      "detail": "ok:www.gstatic.com:204"
-    },
-    {
-      "remark": "🇵🇱 波兰 | POL",
-      "proto": "vless",
-      "detail": "ok:www.gstatic.com:204"
-    },
-    {
-      "remark": "🇳🇱 荷兰 以色列",
+      "remark": "🇩🇪DE_5|1.2MB/s",
       "proto": "vless",
       "detail": "ok:www.gstatic.com:204"
     }
   ],
-  "elapsed_sec": 47.1,
-  "log_file": "tested/logs/2027-01-01.log",
+  "elapsed_sec": 61.1,
+  "log_file": "tested/logs/2027-01-02.log",
   "state_file": "tested/state.json"
 }
